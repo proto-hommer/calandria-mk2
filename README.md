@@ -4,8 +4,18 @@ Nodo [Meshtastic](https://meshtastic.org) de la familia Calandria, hecho con una
 el módulo **Wio-SX1262 for XIAO**, a batería 18650. Se usa con
 [CalandriApp](https://github.com/proto-hommer/calandriapp).
 
-> **Alpha.** Por ahora tiene radio y batería. La pantalla OLED, el GPS y el encoder están conectados
-> en el firmware, pero sin probar en la placa.
+> **Alpha.** Radio, batería, pantalla OLED, encoder y GPS andando en la placa. Sigue en desarrollo.
+
+<p align="center">
+  <img src="img/arranque.jpg" width="32%" alt="Pantalla de arranque con el logo de Calandria">
+  <img src="img/inicio.jpg" width="32%" alt="Carátula de inicio con la hora y la batería">
+  <img src="img/equipo.jpg" width="32%" alt="Carátula Equipo con batería, uso del canal y versión">
+</p>
+<p align="center">
+  <img src="img/waypoints.jpg" width="32%" alt="Brújula hacia un waypoint, con distancia y rumbo">
+  <img src="img/costado.jpg" width="32%" alt="Costado: los USB-C de la XIAO y del cargador, y el encoder">
+  <img src="img/dorso.jpg" width="32%" alt="Dorso de la placa perforada con el cableado">
+</p>
 
 *powered by Meshtastic®*
 
