@@ -10,7 +10,7 @@ Versión [![Calandria MK2](https://img.shields.io/github/v/release/proto-hommer/
 ![Estado: alpha](https://img.shields.io/badge/estado-alpha-ff7a2f)
 
 **¿Nuevo en esto?** Qué es LoRa, una red mesh y Meshtastic, y qué te hace falta, está explicado desde cero en
-[Si recién llegás](https://github.com/proto-hommer/calandriapp#si-recien-llegas), en el repo de CalandriApp.
+[Si recién llegás](https://github.com/proto-hommer/calandriapp#en-dos-minutos), en el repo de CalandriApp.
 
 > [!WARNING]
 > **Esto está en alpha.** La radio, la batería, la pantalla, la perilla y el GPS andan en la placa, pero
