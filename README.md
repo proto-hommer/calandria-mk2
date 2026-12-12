@@ -17,6 +17,9 @@ Versión [![Calandria MK2](https://img.shields.io/github/v/release/proto-hommer/
 > cambia de una versión a otra y puede tener errores. Lo que sigue: medir la carga de la batería y una
 > **carcasa impresa en 3D**.
 
+<p align="center"><img src="img/mk1-mk2.jpg" alt="El MK2 y el MK1 epaper juntos, con sus antenas y el GPS" width="60%"/></p>
+<p align="center"><i>El MK2 (izquierda) junto a su hermano, el MK1 epaper.</i></p>
+
 <p align="center">
   <img src="img/arranque.jpg" alt="Pantalla de arranque con el logo de Calandria" width="32%"/>
   <img src="img/inicio.jpg" alt="Carátula de inicio con la hora y la batería" width="32%"/>
